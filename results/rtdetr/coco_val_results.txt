@@ -1,0 +1,14 @@
+RT-DETR-L (rtdetr-l.pt, released weights) evaluated on COCO val2017, imgsz 640, batch 16
+GPU: Tesla T4 | ultralytics 8.4.250 | torch 2.14.1+cu130
+
+pycocotools bbox evaluation:
+AP  @[IoU=0.50:0.95 | all]    = 0.528
+AP  @[IoU=0.50      | all]    = 0.713
+AP  @[IoU=0.75      | all]    = 0.572
+AP  @[IoU=0.50:0.95 | small]  = 0.344
+AP  @[IoU=0.50:0.95 | medium] = 0.574
+AP  @[IoU=0.50:0.95 | large]  = 0.708
+
+Ultralytics: mAP50-95 0.5279 | mAP50 0.7125
+speed (ms/img): preprocess 0.90, inference 39.14, loss 0.0009, postprocess 0.15
+Paper / Ultralytics docs: 53.0 AP
